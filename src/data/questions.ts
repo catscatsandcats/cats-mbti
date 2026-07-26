@@ -42,7 +42,7 @@ export const questions: Question[] = [
     id: "ei-7",
     axis: "EI",
     optionA: { text: "Big life update?! You text the whole group chat before you've even processed it.", pole: "E" },
-    optionB: { text: "Big life update? You sit with it privately before telling anyone.", pole: "I" },
+    optionB: { text: "Big life update?! You sit with it privately before telling anyone.", pole: "I" },
   },
 
   // Sensing (S) vs iNtuition (N)
@@ -130,7 +130,7 @@ export const questions: Question[] = [
     id: "tf-7",
     axis: "TF",
     optionA: { text: "Someone asks for your honest opinion?! You lead with what's objectively true.", pole: "T" },
-    optionB: { text: "Someone asks for your honest opinion? You lead with what they need to hear.", pole: "F" },
+    optionB: { text: "Someone asks for your honest opinion?! You lead with what they need to hear.", pole: "F" },
   },
 
   // Judging (J) vs Perceiving (P)
