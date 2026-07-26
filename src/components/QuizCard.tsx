@@ -15,7 +15,7 @@ type OptionColor = (typeof OPTION_COLORS)[number];
 
 const colorClasses: Record<OptionColor, string> = {
   sky: "bg-sky/40 border-sky hover:bg-sky/60",
-  blush: "bg-blush/40 border-blush hover:bg-blush/60",
+  blush: "bg-blush/40 border-blush hover:bg-blush/50",
   lilac: "bg-lilac/40 border-lilac hover:bg-lilac/60",
   periwinkle: "bg-periwinkle/40 border-periwinkle hover:bg-periwinkle/60",
 };
