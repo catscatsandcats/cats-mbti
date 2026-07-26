@@ -37,7 +37,7 @@ export function QuizCard({ question, index, total, onAnswer, onBack, canGoBack }
           onClick={() => onAnswer("A")}
           className={`text-left p-6 rounded-3xl border-2 hover:-rotate-1 hover:scale-[1.02] active:scale-95 transition shadow-sm ${colorClasses[colorA]}`}
         >
-          <span className="text-ink text-lg font-medium">{question.optionA.text}</span>
+          <span className="text-ink text-lg font-medium whitespace-pre-line">{question.optionA.text}</span>
         </button>
 
         <span className="self-center -my-2 z-10 text-xs font-bold text-cobalt/50 bg-cream px-3 py-1 rounded-full border-2 border-cream shadow">
@@ -48,7 +48,7 @@ export function QuizCard({ question, index, total, onAnswer, onBack, canGoBack }
           onClick={() => onAnswer("B")}
           className={`text-left p-6 rounded-3xl border-2 hover:rotate-1 hover:scale-[1.02] active:scale-95 transition shadow-sm ${colorClasses[colorB]}`}
         >
-          <span className="text-ink text-lg font-medium">{question.optionB.text}</span>
+          <span className="text-ink text-lg font-medium whitespace-pre-line">{question.optionB.text}</span>
         </button>
       </div>
 
