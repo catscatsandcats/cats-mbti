@@ -5,7 +5,7 @@ export const questions: Question[] = [
   {
     id: "ei-1",
     axis: "EI",
-    optionA: { text: "A party full of strangers? Say less — you're working the whole room!", pole: "E" },
+    optionA: { text: "A party full of strangers? Say less, you're working the whole room!", pole: "E" },
     optionB: { text: "A party full of strangers? You're glued to the one friend you actually know.", pole: "I" },
   },
   {
@@ -61,8 +61,8 @@ export const questions: Question[] = [
   {
     id: "sn-3",
     axis: "SN",
-    optionA: { text: "Friend describes a bizarre dream — you want the play-by-play.", pole: "S" },
-    optionB: { text: "Friend describes a bizarre dream — you want to know what it means.", pole: "N" },
+    optionA: { text: "Friend describes a bizarre dream, you want the play-by-play.", pole: "S" },
+    optionB: { text: "Friend describes a bizarre dream, you want to know what it means.", pole: "N" },
   },
   {
     id: "sn-4",
@@ -79,14 +79,14 @@ export const questions: Question[] = [
   {
     id: "sn-6",
     axis: "SN",
-    optionA: { text: "New gadget arrives — you read the manual cover to cover.", pole: "S" },
-    optionB: { text: "New gadget arrives — you're already imagining ten uses it wasn't made for!", pole: "N" },
+    optionA: { text: "New gadget arrives, you read the manual cover to cover.", pole: "S" },
+    optionB: { text: "New gadget arrives, you're already imagining ten uses it wasn't made for!", pole: "N" },
   },
   {
     id: "sn-7",
     axis: "SN",
-    optionA: { text: "Watching a movie, you're locked into the plot details — what's literally happening.", pole: "S" },
-    optionB: { text: "Watching a movie, you're locked into the symbolism — what it's really about.", pole: "N" },
+    optionA: { text: "Watching a movie, you're locked into the plot details,what's literally happening.", pole: "S" },
+    optionB: { text: "Watching a movie, you're locked into the symbolism,what it's really about.", pole: "N" },
   },
 
   // Thinking (T) vs Feeling (F)
@@ -99,8 +99,8 @@ export const questions: Question[] = [
   {
     id: "tf-2",
     axis: "TF",
-    optionA: { text: "Friend's upset about a mistake — you jump straight to \"here's the fix!\"", pole: "T" },
-    optionB: { text: "Friend's upset about a mistake — you sit with them first, fixing can wait.", pole: "F" },
+    optionA: { text: "Friend's upset about a mistake, you jump straight to \"here's the fix!\"", pole: "T" },
+    optionB: { text: "Friend's upset about a mistake, you sit with them first, fixing can wait.", pole: "F" },
   },
   {
     id: "tf-3",
