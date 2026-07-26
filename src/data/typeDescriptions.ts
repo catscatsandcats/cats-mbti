@@ -52,48 +52,51 @@ export const typeDescriptions: Record<string, TypeInfo> = {
   },
   INTJ: {
     kaomoji: "(=`•ω•´=)",
-    catBreed: "Chartreux",
+    catBreed: "Scottish Fold",
     catWhy:
-      "Chartreux cats watch everything from a comfortable distance, already three moves ahead. Basically you, but with more fur.",
+      "Scottish Folds watch you with that permanently pensive, folded-ear stare — like they're already three moves ahead and waiting for you to catch up.",
     nickname: "The Strategic Planner",
     vibe: "has a five-year plan for the five-year plan",
     accent: "sky",
     image:
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/IC_Blue_Melody_Flipper_CHA_male_EX1_CACIB.jpg/330px-IC_Blue_Melody_Flipper_CHA_male_EX1_CACIB.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Scottish_Fold_-_CFF_cat_show_Heinola_2008-05-03_IMG_7882.JPG/500px-Scottish_Fold_-_CFF_cat_show_Heinola_2008-05-03_IMG_7882.JPG",
     description:
       "You'd rather have a plan that's actually good than a vibe that's merely fine. Not cold — you just think feelings should show their work too.",
   },
   ISTP: {
     kaomoji: "(=ↀωↀ=)",
-    catBreed: "Manx",
+    catBreed: "Norwegian Forest Cat",
     catWhy:
-      "Manx cats are independent, low-maintenance, and quietly excellent at solving problems nobody asked them to solve.",
+      "Norwegian Forest Cats are self-sufficient and built to handle themselves — unbothered by weather or drama, quietly capable of anything.",
     nickname: "The Practical Problem-Solver",
     vibe: "fixed it before you finished explaining what broke",
     accent: "blush",
-    image: "https://upload.wikimedia.org/wikipedia/commons/9/9b/Manx_cat_by_Karen_Weaver.jpg",
+    image:
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Dalaja-Doll-norv%C3%A9gien-ambre-blotched-tabby_avec-blanc_2008_%28cropped%29.jpg/500px-Dalaja-Doll-norv%C3%A9gien-ambre-blotched-tabby_avec-blanc_2008_%28cropped%29.jpg",
     description:
       "Give you a problem and thirty quiet minutes and it's solved — no drama, no narration. You'd rather do the thing than talk about the thing.",
   },
   ISFP: {
     kaomoji: "(=^･^=) ✿",
-    catBreed: "Birman",
-    catWhy: "Birmans are soft-spoken and elegant without trying — they just exist beautifully, the same way you do.",
+    catBreed: "Himalayan",
+    catWhy:
+      "Himalayans are soft, plush, and effortlessly beautiful — no styling required, they just exist like that, the same way you do.",
     nickname: "The Gentle Artist",
     vibe: "vibes first, explains later (if ever)",
     accent: "blush",
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Birmanstrofe.jpg/330px-Birmanstrofe.jpg",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Sonny_Bunny.jpg/330px-Sonny_Bunny.jpg",
     description:
       "You feel things at full volume but express them quietly — through a look, a playlist, a small kind gesture. Rules are more like suggestions.",
   },
   INFP: {
     kaomoji: "(=˘ω˘=)",
-    catBreed: "Himalayan",
-    catWhy: "Himalayans look like they're perpetually daydreaming, and honestly, they probably are. Kindred spirit.",
+    catBreed: "Persian",
+    catWhy:
+      "Persians would rather lounge in a sunbeam and think their private thoughts than deal with, well, any of this. Deeply relatable.",
     nickname: "The Thoughtful Dreamer",
     vibe: "running an entire inner universe, 24/7",
     accent: "lilac",
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Sonny_Bunny.jpg/330px-Sonny_Bunny.jpg",
+    image: "https://upload.wikimedia.org/wikipedia/commons/8/81/Persialainen.jpg",
     description:
       "You've got a whole world going on in there, most of it involving meaning, justice, and at least one daydream currently in progress.",
   },
@@ -123,13 +126,13 @@ export const typeDescriptions: Record<string, TypeInfo> = {
   },
   ESFJ: {
     kaomoji: "(=^ω^=)♡",
-    catBreed: "Tonkinese",
-    catWhy: "Tonkinese cats follow you room to room narrating the whole time — the ultimate warm, chatty co-host.",
+    catBreed: "Burmese",
+    catWhy: "Burmese cats follow you room to room narrating the whole time — the ultimate warm, chatty co-host.",
     nickname: "The Warm Host",
     vibe: "certified group-chat glue",
     accent: "periwinkle",
     image:
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Tonkinese_Cat_-_Leo.jpg/330px-Tonkinese_Cat_-_Leo.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/British_burmese_-_Andel_Alois_at_Cat_show.JPG/500px-British_burmese_-_Andel_Alois_at_Cat_show.JPG",
     description:
       "You remember birthdays, bring snacks nobody asked for, and somehow keep an entire friend group actually in touch with each other.",
   },
@@ -147,62 +150,61 @@ export const typeDescriptions: Record<string, TypeInfo> = {
   },
   ENTJ: {
     kaomoji: "(=`ω´=)ノ",
-    catBreed: "Savannah",
-    catWhy: "Savannahs are bold, athletic, and built to run things. Subtlety was never really the plan.",
+    catBreed: "Bengal",
+    catWhy: "Bengals are bold, athletic, and built to run things. Subtlety was never really the plan.",
     nickname: "The Bold Leader",
     vibe: "has main-character energy and the itinerary to prove it",
     accent: "sky",
     image:
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Savannah_Cat_portrait.jpg/330px-Savannah_Cat_portrait.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Paintedcats_Red_Star_standing.jpg/330px-Paintedcats_Red_Star_standing.jpg",
     description:
       "You've got a plan, a backup plan, and very little patience for indecision — including your own. Ambition looks good on you.",
   },
   ESTP: {
     kaomoji: "(=ↀ_ↀ=)",
-    catBreed: "Bengal",
-    catWhy: "Bengals are all motion, all the time — allergic to sitting still, just like you mid-spontaneous-plan.",
+    catBreed: "Munchkin",
+    catWhy:
+      "Munchkins are short-legged chaos agents who refuse to sit still — allergic to sitting still, just like you mid-spontaneous-plan.",
     nickname: "The Energetic Doer",
     vibe: "said \"let's just go\" and somehow it worked out",
     accent: "blush",
-    image:
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Paintedcats_Red_Star_standing.jpg/330px-Paintedcats_Red_Star_standing.jpg",
+    image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Longhairedmunchkin.jpg",
     description:
       "You're allergic to overthinking. See it, do it, laugh about it later — probably while already doing the next thing.",
   },
   ESFP: {
     kaomoji: "ᕙ(=^‥^=)ᕗ",
-    catBreed: "Devon Rex",
-    catWhy: "Devon Rexes are mischievous little performers who thrive on an audience. You'd fit right in.",
+    catBreed: "Sphynx",
+    catWhy: "Sphynxes are dramatic, hairless little performers who thrive on an audience. You'd fit right in.",
     nickname: "The Spontaneous Entertainer",
     vibe: "is the party, not just at it",
     accent: "blush",
     image:
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Devon_Rex_Cassini.jpeg/330px-Devon_Rex_Cassini.jpeg",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Sphynx_-_cat._img_031.jpg/500px-Sphynx_-_cat._img_031.jpg",
     description:
       "You turn a boring errand into the best part of someone's day without even trying. Life's more fun with you in the room and you know it.",
   },
   ENFP: {
     kaomoji: "٩(=^‥^=)۶",
-    catBreed: "Turkish Van",
+    catBreed: "Siberian",
     catWhy:
-      "Turkish Vans famously love water and chaos in equal measure — a fitting metaphor for your whole personality.",
+      "Siberians famously love water, climbing, and chasing whatever's new — a fitting metaphor for your whole personality.",
     nickname: "The Enthusiastic Explorer",
     vibe: "three new obsessions since breakfast, all of them very serious",
     accent: "lilac",
     image:
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Turkish_Van_cat_transparent_%28cropped%29.png/330px-Turkish_Van_cat_transparent_%28cropped%29.png",
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Samiha%27s_Siberian_cat_Moon_Pie.jpg/500px-Samiha%27s_Siberian_cat_Moon_Pie.jpg",
     description:
       "New idea, new obsession, new best friend — all before lunch. Somehow it all makes complete sense inside your head.",
   },
   ENTP: {
     kaomoji: "(=^‥^=)?!",
-    catBreed: "Oriental Shorthair",
-    catWhy: "Oriental Shorthairs will not stop talking back, and honestly, neither will you. Iconic energy.",
+    catBreed: "Siamese",
+    catWhy: "Siamese cats will not stop talking back, and honestly, neither will you. Iconic energy.",
     nickname: "The Inventive Debater",
     vibe: "will argue a side they don't even believe, just to see what happens",
     accent: "sky",
-    image:
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Fatale_de_la_l%C3%A9gende_d%27ali.jpg/330px-Fatale_de_la_l%C3%A9gende_d%27ali.jpg",
+    image: "https://upload.wikimedia.org/wikipedia/commons/1/16/Siamese_cat_Vaillante.JPG",
     description:
       "Debate isn't conflict to you, it's basically a sport. You're energized by a good \"actually, hear me out\" more than almost anything else.",
   },
