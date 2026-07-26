@@ -19,7 +19,7 @@ export function AxisBar({ result }: AxisBarProps) {
         </span>
       </div>
       <div className="h-3 w-full rounded-full overflow-hidden bg-ink/10 flex">
-        <div className="h-full bg-periwinkle" style={{ width: `${leftPercent}%` }} />
+        <div className="h-full bg-lilac" style={{ width: `${leftPercent}%` }} />
         <div className="h-full bg-blush" style={{ width: `${rightPercent}%` }} />
       </div>
     </div>
