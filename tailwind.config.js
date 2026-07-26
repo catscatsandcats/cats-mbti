@@ -13,7 +13,7 @@ export default {
         blush: "#FAD3E4",
         lilac: "#D9C7F5",
         periwinkle: "#9FB3E8",
-        cobalt: "#4C7FE0",
+        cobalt: "#2080DF",
         ink: "#372F55",
       },
       keyframes: {
