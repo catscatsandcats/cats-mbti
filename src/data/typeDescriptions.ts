@@ -13,7 +13,7 @@ export interface TypeInfo {
 
 export const typeDescriptions: Record<string, TypeInfo> = {
   ISTJ: {
-    kaomoji: "(=^-ω-^=)",
+    kaomoji: "₍^-⩊-^₎",
     catBreed: "British Shorthair",
     catWhy:
       "British Shorthairs are steady, low-drama, and quietly devoted to their routines — much like you and your color-coded calendar.",
@@ -26,7 +26,7 @@ export const typeDescriptions: Record<string, TypeInfo> = {
       "You're the human equivalent of a well-labeled filing cabinet. You follow through, keep your word, and chaos quietly rearranges itself around you until it behaves.",
   },
   ISFJ: {
-    kaomoji: "(=^･ᆺ･^=) ♡",
+    kaomoji: "ᓚ₍^⌒ᴗ⌒^₎♡",
     catBreed: "Ragdoll",
     catWhy:
       "Ragdolls go limp with trust the second they're held — that's you, quietly taking care of everyone until someone finally takes care of you.",
@@ -39,7 +39,7 @@ export const typeDescriptions: Record<string, TypeInfo> = {
       "You clock what people need before they say it out loud. Underrated superpower: showing up, every single time, without making it a whole thing.",
   },
   INFJ: {
-    kaomoji: "(=^-˕-^=)",
+    kaomoji: "𐔌՞˙‿˙՞𐦯 ✩",
     catBreed: "Russian Blue",
     catWhy: "Russian Blues bond fiercely with a select few and stay wary of everyone else. Sound familiar?",
     nickname: "The Insightful Idealist",
@@ -51,7 +51,7 @@ export const typeDescriptions: Record<string, TypeInfo> = {
       "You're somehow both the dreamiest person in the room and the one who called it early. People bring you their real problems, not the small talk.",
   },
   INTJ: {
-    kaomoji: "(=`•ω•´=)",
+    kaomoji: "≽^¬ ¬^≼",
     catBreed: "Scottish Fold",
     catWhy:
       "Scottish Folds watch you with that permanently pensive, folded-ear stare — like they're already three moves ahead and waiting for you to catch up.",
@@ -64,7 +64,7 @@ export const typeDescriptions: Record<string, TypeInfo> = {
       "You'd rather have a plan that's actually good than a vibe that's merely fine. Not cold — you just think feelings should show their work too.",
   },
   ISTP: {
-    kaomoji: "(=ↀωↀ=)",
+    kaomoji: "≽^•ヘ•^≼",
     catBreed: "Norwegian Forest Cat",
     catWhy:
       "Norwegian Forest Cats are self-sufficient and built to handle themselves — unbothered by weather or drama, quietly capable of anything.",
@@ -77,7 +77,7 @@ export const typeDescriptions: Record<string, TypeInfo> = {
       "Give you a problem and thirty quiet minutes and it's solved — no drama, no narration. You'd rather do the thing than talk about the thing.",
   },
   ISFP: {
-    kaomoji: "(=^･^=) ✿",
+    kaomoji: "₍^ㅇㅅㅇ^₎ ❀",
     catBreed: "Himalayan",
     catWhy:
       "Himalayans are soft, plush, and effortlessly beautiful — no styling required, they just exist like that, the same way you do.",
@@ -89,7 +89,7 @@ export const typeDescriptions: Record<string, TypeInfo> = {
       "You feel things at full volume but express them quietly — through a look, a playlist, a small kind gesture. Rules are more like suggestions.",
   },
   INFP: {
-    kaomoji: "(=˘ω˘=)",
+    kaomoji: "૮ ‿ ‿ ა ⋆⭒˚",
     catBreed: "Persian",
     catWhy:
       "Persians would rather lounge in a sunbeam and think their private thoughts than deal with, well, any of this. Deeply relatable.",
@@ -101,7 +101,7 @@ export const typeDescriptions: Record<string, TypeInfo> = {
       "You've got a whole world going on in there, most of it involving meaning, justice, and at least one daydream currently in progress.",
   },
   INTP: {
-    kaomoji: "(=￣・ω・￣=)?",
+    kaomoji: "₍^°⩊°^₎ ?",
     catBreed: "Abyssinian",
     catWhy: "Abyssinians investigate every open drawer, box, and bag in the house purely because they can. You get it.",
     nickname: "The Curious Analyst",
@@ -112,7 +112,7 @@ export const typeDescriptions: Record<string, TypeInfo> = {
       "You collect ideas the way other people collect playlists. Precise, skeptical, and quietly delighted whenever a theory falls apart under questioning.",
   },
   ESTJ: {
-    kaomoji: "(=`-´=)ノ",
+    kaomoji: "₍^•̀ᴗ•́^₎Ⳋ",
     catBreed: "American Shorthair",
     catWhy:
       "American Shorthairs are no-nonsense, capable, and mildly judgmental of anyone without a plan. Iconic.",
@@ -125,7 +125,7 @@ export const typeDescriptions: Record<string, TypeInfo> = {
       "You saw the mess, made a plan, and were three steps into fixing it while everyone else was still discussing it. Efficiency is a personality trait.",
   },
   ESFJ: {
-    kaomoji: "(=^ω^=)♡",
+    kaomoji: "₍^♡ᴗ♡^₎",
     catBreed: "Burmese",
     catWhy: "Burmese cats follow you room to room narrating the whole time — the ultimate warm, chatty co-host.",
     nickname: "The Warm Host",
@@ -137,7 +137,7 @@ export const typeDescriptions: Record<string, TypeInfo> = {
       "You remember birthdays, bring snacks nobody asked for, and somehow keep an entire friend group actually in touch with each other.",
   },
   ENFJ: {
-    kaomoji: "(=^-ω-^=)ノ",
+    kaomoji: "≽^✧ᴗ✧^≼",
     catBreed: "Maine Coon",
     catWhy: "Maine Coons are huge, gentle, and somehow everyone's favorite — the unofficial mayor of the house, just like you.",
     nickname: "The Inspiring Mentor",
@@ -149,7 +149,7 @@ export const typeDescriptions: Record<string, TypeInfo> = {
       "You walk into a room and somehow read the whole vibe instantly. Mildly suspicious. Extremely appreciated when it actually matters.",
   },
   ENTJ: {
-    kaomoji: "(=`ω´=)ノ",
+    kaomoji: "𐔌՞ó⩊ò՞𐦯 ⟡",
     catBreed: "Bengal",
     catWhy: "Bengals are bold, athletic, and built to run things. Subtlety was never really the plan.",
     nickname: "The Bold Leader",
@@ -161,7 +161,7 @@ export const typeDescriptions: Record<string, TypeInfo> = {
       "You've got a plan, a backup plan, and very little patience for indecision — including your own. Ambition looks good on you.",
   },
   ESTP: {
-    kaomoji: "(=ↀ_ↀ=)",
+    kaomoji: "ᓚ₍^≧⩊≦^₎",
     catBreed: "Munchkin",
     catWhy:
       "Munchkins are short-legged chaos agents who refuse to sit still — allergic to sitting still, just like you mid-spontaneous-plan.",
@@ -173,7 +173,7 @@ export const typeDescriptions: Record<string, TypeInfo> = {
       "You're allergic to overthinking. See it, do it, laugh about it later — probably while already doing the next thing.",
   },
   ESFP: {
-    kaomoji: "ᕙ(=^‥^=)ᕗ",
+    kaomoji: "☆*:･₍^＊ᴗ＊^₎･:*☆",
     catBreed: "Sphynx",
     catWhy: "Sphynxes are dramatic, hairless little performers who thrive on an audience. You'd fit right in.",
     nickname: "The Spontaneous Entertainer",
@@ -185,7 +185,7 @@ export const typeDescriptions: Record<string, TypeInfo> = {
       "You turn a boring errand into the best part of someone's day without even trying. Life's more fun with you in the room and you know it.",
   },
   ENFP: {
-    kaomoji: "٩(=^‥^=)۶",
+    kaomoji: "૮ ᗒ⩊ᗕ ა ☆",
     catBreed: "Siberian",
     catWhy:
       "Siberians famously love water, climbing, and chasing whatever's new — a fitting metaphor for your whole personality.",
@@ -198,7 +198,7 @@ export const typeDescriptions: Record<string, TypeInfo> = {
       "New idea, new obsession, new best friend — all before lunch. Somehow it all makes complete sense inside your head.",
   },
   ENTP: {
-    kaomoji: "(=^‥^=)?!",
+    kaomoji: "₍^•ᗝ•^₎ ?!",
     catBreed: "Siamese",
     catWhy: "Siamese cats will not stop talking back, and honestly, neither will you. Iconic energy.",
     nickname: "The Inventive Debater",
