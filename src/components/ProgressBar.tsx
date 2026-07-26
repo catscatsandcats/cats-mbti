@@ -19,7 +19,7 @@ export function ProgressBar({ current, total }: ProgressBarProps) {
           style={{ width: `${percent}%` }}
         />
         <span
-          className="absolute top-1/2 text-base leading-none -translate-x-full -translate-y-1/2 text-cobalt whitespace-nowrap transition-all duration-500 ease-out"
+          className="absolute top-1/2 text-xs leading-none -translate-x-full -translate-y-1/2 text-white whitespace-nowrap transition-all duration-500 ease-out"
           style={{ left: `${percent}%` }}
         >
           𑄝
