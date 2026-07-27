@@ -55,13 +55,13 @@ export function ResultScreen({ result, onRetake, onSeeBest, onSeeWorst, onSeeGal
   const [showPetals, setShowPetals] = useState(true);
 
   useEffect(() => {
-    const timer = setTimeout(() => setShowPetals(false), 4200);
+    const timer = setTimeout(() => setShowPetals(false), 5000);
     return () => clearTimeout(timer);
   }, []);
 
   return (
     <div className="w-full max-w-4xl mx-auto flex flex-col items-center gap-5 animate-pop">
-      {showPetals && <Petals />}
+      {showPetals && <Petals accent={info.accent} />}
 
       <span className="text-sm font-semibold tracking-widest text-cobalt/70 uppercase">
         ☆ paws for a drumroll ☆
