@@ -1,11 +1,17 @@
 import { useEffect, useState } from "react";
 import type { QuizResult } from "../lib/scoring";
 import { typeDescriptions, type Accent } from "../data/typeDescriptions";
+import { typeTraits } from "../data/typeTraits";
+import { getCompatibility } from "../data/compatibility";
 import { AxisBar } from "./AxisBar";
 import { CatPortrait } from "./CatPortrait";
 import { CatImage } from "./CatImage";
 import { Petals } from "./Petals";
 import { LetterGuide } from "./LetterGuide";
+import { TraitPanel } from "./TraitPanel";
+import { TraitPills } from "./TraitPills";
+import { StatBlock } from "./StatBlock";
+import { MatchPreview } from "./MatchPreview";
 
 interface ResultScreenProps {
   result: QuizResult;
@@ -26,8 +32,25 @@ function article(word: string): string {
   return /^[aeiou]/i.test(word) ? "an" : "a";
 }
 
+function Bullets({ items }: { items: string[] }) {
+  return (
+    <ul className="flex flex-col gap-1.5">
+      {items.map((item) => (
+        <li key={item} className="flex gap-2.5 text-ink/80">
+          <span className="text-cobalt/60" aria-hidden>
+            ✿
+          </span>
+          <span>{item}</span>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
 export function ResultScreen({ result, onRetake, onSeeBest, onSeeWorst, onSeeGallery }: ResultScreenProps) {
   const info = typeDescriptions[result.type];
+  const traits = typeTraits[result.type];
+  const compatibility = getCompatibility(result.type);
   const accent = accentClasses[info.accent];
   const [showPetals, setShowPetals] = useState(true);
 
@@ -37,38 +60,83 @@ export function ResultScreen({ result, onRetake, onSeeBest, onSeeWorst, onSeeGal
   }, []);
 
   return (
-    <div className="w-full max-w-xl mx-auto flex flex-col items-center gap-7 text-center animate-pop">
+    <div className="w-full max-w-4xl mx-auto flex flex-col items-center gap-5 animate-pop">
       {showPetals && <Petals />}
 
       <span className="text-sm font-semibold tracking-widest text-cobalt/70 uppercase">
         ☆ paws for a drumroll ☆
       </span>
 
-      <div className="flex flex-col items-center gap-2">
-        <div className="relative inline-flex">
-          <CatImage src={info.image} alt={info.catBreed} accent={info.accent} size="lg" />
-          <div className="absolute -bottom-3 -right-3">
-            <CatPortrait kaomoji={info.kaomoji} accent={info.accent} />
-          </div>
-        </div>
-        <h1 className="text-3xl sm:text-4xl font-bold text-ink mt-4">
-          you're {article(info.catBreed)} {info.catBreed}
-        </h1>
-        <p className="text-xl font-bold text-cobalt">({result.type})</p>
-        <h2 className="text-2xl font-bold text-ink mt-1">{info.nickname}</h2>
-        <p className="text-ink/50 font-semibold italic">"{info.vibe}"</p>
-      </div>
-
-      <p className="text-ink/80 text-lg">{info.description}</p>
-      <p className="text-ink/70 text-base">{info.catWhy}</p>
-
-      <div
-        className={`w-full flex flex-col gap-5 p-6 rounded-3xl border-2 ${accent.border} ${accent.bg} text-left`}
+      {/* the poster */}
+      <article
+        className={`w-full flex flex-col gap-4 sm:gap-5 p-3 sm:p-7 rounded-[2rem] border-2 ${accent.border} ${accent.bg}`}
       >
-        {result.axes.map((axis) => (
-          <AxisBar key={axis.axis} result={axis} />
-        ))}
-      </div>
+        {/* masthead: portrait beside the identity */}
+        <header className="flex flex-col sm:flex-row items-center sm:items-start gap-5 sm:gap-7">
+          <div className="relative shrink-0">
+            <CatImage src={info.image} alt={info.catBreed} accent={info.accent} size="lg" />
+            <div className="absolute -bottom-3 -right-3">
+              <CatPortrait kaomoji={info.kaomoji} accent={info.accent} />
+            </div>
+          </div>
+
+          <div className="flex-1 flex flex-col gap-2 text-center sm:text-left">
+            <p className="text-sm font-semibold tracking-widest text-ink/50 uppercase">you are...</p>
+            <h1 className="text-3xl sm:text-4xl font-bold text-ink leading-tight">
+              {article(info.catBreed)} {info.catBreed}
+            </h1>
+            <p className="text-xl font-bold text-cobalt">
+              {result.type} — {info.nickname}
+            </p>
+            <p className="text-ink/50 font-semibold italic">"{info.vibe}"</p>
+            <div className="mt-2">
+              <TraitPills traits={traits.traits} accent={info.accent} />
+            </div>
+          </div>
+        </header>
+
+        <p className="text-ink/80 text-lg text-center sm:text-left">{info.description}</p>
+
+        <div className="grid sm:grid-cols-2 gap-4">
+          <TraitPanel title="strengths">
+            <Bullets items={traits.strengths} />
+          </TraitPanel>
+          <TraitPanel title="weaknesses">
+            <Bullets items={traits.weaknesses} />
+          </TraitPanel>
+        </div>
+
+        {/* compact enough to sit side by side even on a phone */}
+        <div className="grid grid-cols-2 gap-3 sm:gap-4">
+          <TraitPanel title="cat stats">
+            <StatBlock stats={traits.stats} />
+          </TraitPanel>
+          <TraitPanel title="why this breed?">
+            <p className="text-ink/80 text-sm sm:text-base">{info.catWhy}</p>
+          </TraitPanel>
+        </div>
+
+        <TraitPanel title="your letters">
+          <div className="flex flex-col gap-5">
+            {result.axes.map((axis) => (
+              <AxisBar key={axis.axis} result={axis} />
+            ))}
+          </div>
+        </TraitPanel>
+
+        <div className="grid grid-cols-2 gap-3 sm:gap-4">
+          <TraitPanel title="i vibe with ♡">
+            <MatchPreview matches={compatibility.best} onSeeMore={onSeeBest} />
+          </TraitPanel>
+          <TraitPanel title="i clash with">
+            <MatchPreview matches={compatibility.worst} onSeeMore={onSeeWorst} />
+          </TraitPanel>
+        </div>
+
+        <footer className="pt-1 text-center text-sm font-bold text-ink/40">
+          what kind of cat are you? ✿ a highly unscientific mbti test
+        </footer>
+      </article>
 
       <LetterGuide />
 
