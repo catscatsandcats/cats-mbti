@@ -1,6 +1,7 @@
 import { typeDescriptions } from "../data/typeDescriptions";
 import type { Match } from "../data/compatibility";
 import { CatImage } from "./CatImage";
+import { CatPortrait } from "./CatPortrait";
 
 interface MatchPreviewProps {
   matches: [Match, Match];
@@ -12,7 +13,7 @@ export function MatchPreview({ matches, onSeeMore }: MatchPreviewProps) {
   return (
     <button
       onClick={onSeeMore}
-      className="w-full flex justify-center gap-2 sm:gap-5 hover:scale-[1.03] active:scale-95 transition"
+      className="w-full flex flex-col sm:flex-row justify-center items-center gap-4 sm:gap-5 hover:scale-[1.03] active:scale-95 transition"
     >
       {matches.map((match) => {
         const info = typeDescriptions[match.type];
@@ -24,6 +25,7 @@ export function MatchPreview({ matches, onSeeMore }: MatchPreviewProps) {
               {info.catBreed}
             </span>
             <span className="text-xs font-bold text-cobalt">({match.type})</span>
+            <CatPortrait kaomoji={info.kaomoji} accent={info.accent} size="xs" />
           </span>
         );
       })}
