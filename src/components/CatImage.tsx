@@ -4,7 +4,8 @@ interface CatImageProps {
   src: string;
   alt: string;
   accent: Accent;
-  size?: "sm" | "lg";
+  /** "thumb" shrinks on phones so two can sit side by side in a half-width panel. */
+  size?: "sm" | "lg" | "thumb";
 }
 
 const accentBorder: Record<Accent, string> = {
@@ -14,15 +15,32 @@ const accentBorder: Record<Accent, string> = {
   blush: "border-blush",
 };
 
-export function CatImage({ src, alt, accent, size = "sm" }: CatImageProps) {
-  const dims = size === "lg" ? "w-48 h-48" : "w-28 h-28";
+/** Low-opacity wash that pulls mismatched stock-photo backgrounds toward the type's accent. */
+const accentWash: Record<Accent, string> = {
+  sky: "bg-sky/20",
+  lilac: "bg-lilac/20",
+  periwinkle: "bg-periwinkle/20",
+  blush: "bg-blush/20",
+};
 
+const sizes: Record<NonNullable<CatImageProps["size"]>, string> = {
+  sm: "w-28 h-28",
+  lg: "w-48 h-48",
+  thumb: "w-16 h-16 sm:w-28 sm:h-28",
+};
+
+export function CatImage({ src, alt, accent, size = "sm" }: CatImageProps) {
   return (
-    <img
-      src={src}
-      alt={alt}
-      loading="lazy"
-      className={`${dims} rounded-3xl object-cover object-top border-4 ${accentBorder[accent]} shadow-md animate-pop`}
-    />
+    <span
+      className={`relative inline-block shrink-0 ${sizes[size]} rounded-3xl overflow-hidden border-4 ${accentBorder[accent]} shadow-md animate-pop`}
+    >
+      <img
+        src={src}
+        alt={alt}
+        loading="lazy"
+        className="w-full h-full object-cover object-top saturate-[.8] contrast-[.95]"
+      />
+      <span className={`absolute inset-0 ${accentWash[accent]}`} aria-hidden />
+    </span>
   );
 }

@@ -1,0 +1,32 @@
+import { typeDescriptions } from "../data/typeDescriptions";
+import type { Match } from "../data/compatibility";
+import { CatImage } from "./CatImage";
+
+interface MatchPreviewProps {
+  matches: [Match, Match];
+  onSeeMore: () => void;
+}
+
+/** The two matched cats as thumbnails, linking through to the full match screen. */
+export function MatchPreview({ matches, onSeeMore }: MatchPreviewProps) {
+  return (
+    <button
+      onClick={onSeeMore}
+      className="w-full flex justify-center gap-2 sm:gap-5 hover:scale-[1.03] active:scale-95 transition"
+    >
+      {matches.map((match) => {
+        const info = typeDescriptions[match.type];
+        return (
+          <span key={match.type} className="flex flex-col items-center gap-1 text-center">
+            <CatImage src={info.image} alt={info.catBreed} accent={info.accent} size="thumb" />
+            {/* two lines reserved so a wrapping breed name keeps both type codes aligned */}
+            <span className="flex items-center min-h-[2.4em] text-xs sm:text-sm font-bold text-ink leading-tight">
+              {info.catBreed}
+            </span>
+            <span className="text-xs font-bold text-cobalt">({match.type})</span>
+          </span>
+        );
+      })}
+    </button>
+  );
+}
