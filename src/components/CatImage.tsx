@@ -4,8 +4,11 @@ interface CatImageProps {
   src: string;
   alt: string;
   accent: Accent;
-  /** "thumb" shrinks on phones so two can sit side by side in a half-width panel. */
-  size?: "sm" | "lg" | "thumb";
+  /**
+   * "thumb" shrinks on phones so two can sit side by side in a half-width panel.
+   * "xs" fits inline in a card header next to the kaomoji.
+   */
+  size?: "xs" | "sm" | "lg" | "thumb";
 }
 
 const accentBorder: Record<Accent, string> = {
@@ -24,6 +27,7 @@ const accentWash: Record<Accent, string> = {
 };
 
 const sizes: Record<NonNullable<CatImageProps["size"]>, string> = {
+  xs: "w-14 h-14 sm:w-20 sm:h-20",
   sm: "w-28 h-28",
   lg: "w-48 h-48",
   thumb: "w-16 h-16 sm:w-28 sm:h-28",

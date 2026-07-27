@@ -48,29 +48,30 @@ export function MatchScreen({ kind, type, onBack, onSwitch, onRetake }: MatchScr
                 isBest ? accent.border : "border-dashed border-cobalt/40"
               } ${accent.bg}`}
             >
-              <div className="flex items-center justify-between gap-3">
-                <div className="flex items-center gap-3">
-                  <CatPortrait kaomoji={info.kaomoji} accent={info.accent} />
-                  <div className="flex flex-col items-start">
-                    <span className="text-xl font-bold text-ink">{info.catBreed}</span>
-                    <span className="text-sm font-bold text-cobalt">({match.type})</span>
-                  </div>
+              <div className="flex items-center gap-3">
+                <CatImage src={info.image} alt={info.catBreed} accent={info.accent} size="xs" />
+                <div className="flex flex-col items-start min-w-0">
+                  <span className="text-xl font-bold text-ink leading-tight">{info.catBreed}</span>
+                  <span className="text-sm font-bold text-cobalt">({match.type})</span>
                 </div>
-                <span className="text-xs font-semibold text-ink/40">
-                  {isOpen ? "tap to close ˄" : "tap to learn more ˅"}
-                </span>
+                <div className="ml-auto shrink-0">
+                  <CatPortrait kaomoji={info.kaomoji} accent={info.accent} />
+                </div>
               </div>
               <p className="text-ink/70">{match.blurb}</p>
 
               {isOpen && (
                 <div className="flex flex-col items-center gap-3 pt-3 border-t-2 border-dashed border-ink/10 animate-pop">
-                  <CatImage src={info.image} alt={info.catBreed} accent={info.accent} />
                   <p className="text-ink font-bold">{info.nickname}</p>
                   <p className="text-ink/50 italic font-semibold">"{info.vibe}"</p>
                   <p className="text-ink/70">{info.description}</p>
                   <p className="text-ink/70">{info.catWhy}</p>
                 </div>
               )}
+
+              <span className="text-xs font-semibold text-ink/40 self-end">
+                {isOpen ? "tap to close ˄" : "tap to learn more ˅"}
+              </span>
             </button>
           );
         })}
