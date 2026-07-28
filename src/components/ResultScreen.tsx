@@ -86,7 +86,7 @@ export function ResultScreen({ result, onRetake, onSeeBest, onSeeWorst, onSeeGal
               {article(info.catBreed)} {info.catBreed}
             </h1>
             <p className="text-xl font-bold text-cobalt">
-              {result.type} — {info.nickname}
+              {result.type} - {info.nickname}
             </p>
             <p className="text-ink/50 font-semibold italic">"{info.vibe}"</p>
             <div className="mt-2">
@@ -125,10 +125,10 @@ export function ResultScreen({ result, onRetake, onSeeBest, onSeeWorst, onSeeGal
         </TraitPanel>
 
         <div className="grid grid-cols-2 gap-3 sm:gap-4">
-          <TraitPanel title="i vibe with ♡">
+          <TraitPanel title="vibe with (^ᴗ^)">
             <MatchPreview matches={compatibility.best} onSeeMore={onSeeBest} />
           </TraitPanel>
-          <TraitPanel title="i clash with">
+          <TraitPanel title="clash with (T⌢T)">
             <MatchPreview matches={compatibility.worst} onSeeMore={onSeeWorst} />
           </TraitPanel>
         </div>
@@ -145,13 +145,13 @@ export function ResultScreen({ result, onRetake, onSeeBest, onSeeWorst, onSeeGal
           onClick={onSeeBest}
           className="flex-1 px-6 py-4 rounded-full bg-cobalt text-cream font-bold text-lg shadow-md hover:animate-wiggle active:scale-95 transition"
         >
-          who do i vibe with? ♡
+          who do i vibe with? (^ᴗ^)
         </button>
         <button
           onClick={onSeeWorst}
           className="flex-1 px-6 py-4 rounded-full bg-cloud text-cobalt font-bold text-lg border-2 border-cobalt/30 shadow-sm hover:animate-wiggle active:scale-95 transition"
         >
-          who don't i get along with?
+          who don't i get along with? (T⌢T)
         </button>
       </div>
 
