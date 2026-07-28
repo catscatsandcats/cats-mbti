@@ -5,14 +5,14 @@ export const questions: Question[] = [
   {
     id: "ei-1",
     axis: "EI",
-    optionA: { text: "A party full of strangers? Say less - you're working the whole room!", pole: "E" },
-    optionB: { text: "A party full of strangers? You're glued to the one friend you actually know.", pole: "I" },
+    optionA: { text: "You walk into a party full of strangers. Say less - you're working the whole room!", pole: "E" },
+    optionB: { text: "You walk into a party full of strangers. You're glued to the one friend you actually know.", pole: "I" },
   },
   {
     id: "ei-2",
     axis: "EI",
-    optionA: { text: "Rough week. You recharge by dragging your friends out for chaos.", pole: "E" },
-    optionB: { text: "Rough week. You recharge by going dark and telling no one.", pole: "I" },
+    optionA: { text: "It's been a rough week. You recharge by dragging your friends out for chaos.", pole: "E" },
+    optionB: { text: "It's been a rough week. You recharge by going dark and telling no one.", pole: "I" },
   },
   {
     id: "ei-3",
@@ -23,8 +23,8 @@ export const questions: Question[] = [
   {
     id: "ei-4",
     axis: "EI",
-    optionA: { text: "On a group project, you think out loud and talk it out with everyone.", pole: "E" },
-    optionB: { text: "On a group project, you go quiet, think it through, then drop the take.", pole: "I" },
+    optionA: { text: "When working on a group project, you think out loud and talk it out with everyone.", pole: "E" },
+    optionB: { text: "When working on a group project, you go quiet, think it through, then drop the take.", pole: "I" },
   },
   {
     id: "ei-5",
@@ -35,22 +35,22 @@ export const questions: Question[] = [
   {
     id: "ei-6",
     axis: "EI",
-    optionA: { text: "Free weekend, zero plans: you're texting the whole group chat immediately!", pole: "E" },
-    optionB: { text: "Free weekend, zero plans: perfect, nobody talk to you.", pole: "I" },
+    optionA: { text: "It's a free weekend and you've got zero plans - you're texting the whole group chat immediately!", pole: "E" },
+    optionB: { text: "It's a free weekend and you've got zero plans - perfect, nobody talk to you.", pole: "I" },
   },
   {
     id: "ei-7",
     axis: "EI",
-    optionA: { text: "Big life update?! You text the whole group chat before you've even processed it.", pole: "E" },
-    optionB: { text: "Big life update?! You sit with it privately before telling anyone.", pole: "I" },
+    optionA: { text: "Something big just happened in your life - you text the whole group chat before you've even processed it!", pole: "E" },
+    optionB: { text: "Something big just happened in your life - you sit with it privately before telling anyone.", pole: "I" },
   },
 
   // Sensing (S) vs iNtuition (N)
   {
     id: "sn-1",
     axis: "SN",
-    optionA: { text: "Learning something new, you want clear steps and examples to follow.", pole: "S" },
-    optionB: { text: "Learning something new, you want the big idea first - details can wait.", pole: "N" },
+    optionA: { text: "When learning something new, you want clear steps and examples to follow.", pole: "S" },
+    optionB: { text: "When learning something new, you want the big idea first - details can wait.", pole: "N" },
   },
   {
     id: "sn-2",
@@ -67,8 +67,8 @@ export const questions: Question[] = [
   {
     id: "sn-4",
     axis: "SN",
-    optionA: { text: "Solving a problem, you go with what's actually worked before.", pole: "S" },
-    optionB: { text: "Solving a problem, you go with the hunch that feels right.", pole: "N" },
+    optionA: { text: "When solving a problem, you go with what's actually worked before.", pole: "S" },
+    optionB: { text: "When solving a problem, you go with the hunch that feels right.", pole: "N" },
   },
   {
     id: "sn-5",
@@ -85,16 +85,16 @@ export const questions: Question[] = [
   {
     id: "sn-7",
     axis: "SN",
-    optionA: { text: "Watching a movie, you're locked into the plot details - what's literally happening.", pole: "S" },
-    optionB: { text: "Watching a movie, you're locked into the symbolism - what it's really about.", pole: "N" },
+    optionA: { text: "When watching a movie, you're locked into the plot details - what's literally happening.", pole: "S" },
+    optionB: { text: "When watching a movie, you're locked into the symbolism - what it's really about.", pole: "N" },
   },
 
   // Thinking (T) vs Feeling (F)
   {
     id: "tf-1",
     axis: "TF",
-    optionA: { text: "Big decision: you run the logic and pick whatever wins on paper.", pole: "T" },
-    optionB: { text: "Big decision: you check your gut and who it'll affect.", pole: "F" },
+    optionA: { text: "Your big decision: you run the logic and pick whatever wins on paper.", pole: "T" },
+    optionB: { text: "Your big decision: you check your gut and who it'll affect.", pole: "F" },
   },
   {
     id: "tf-2",
@@ -111,14 +111,14 @@ export const questions: Question[] = [
   {
     id: "tf-4",
     axis: "TF",
-    optionA: { text: "Giving feedback, you just say what's wrong. No cushioning!", pole: "T" },
-    optionB: { text: "Giving feedback, you wrap it up nice so it doesn't sting.", pole: "F" },
+    optionA: { text: "When giving feedback, you just say what's wrong. No cushioning!", pole: "T" },
+    optionB: { text: "When giving feedback, you wrap it up nice so it doesn't sting.", pole: "F" },
   },
   {
     id: "tf-5",
     axis: "TF",
-    optionA: { text: "Mid-disagreement, being right matters more than keeping the peace.", pole: "T" },
-    optionB: { text: "Mid-disagreement, keeping the peace matters more than being right.", pole: "F" },
+    optionA: { text: "During a disagreement, being right matters more than keeping the peace.", pole: "T" },
+    optionB: { text: "During a disagreement, keeping the peace matters more than being right.", pole: "F" },
   },
   {
     id: "tf-6",
@@ -137,8 +137,8 @@ export const questions: Question[] = [
   {
     id: "jp-1",
     axis: "JP",
-    optionA: { text: "Dream weekend: mapped out, timed, basically an itinerary.", pole: "J" },
-    optionB: { text: "Dream weekend: no plan, vibes decide what happens next.", pole: "P" },
+    optionA: { text: "Your dream weekend: mapped out, timed, basically an itinerary.", pole: "J" },
+    optionB: { text: "Your dream weekend: no plan, vibes decide what happens next.", pole: "P" },
   },
   {
     id: "jp-2",
