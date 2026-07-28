@@ -47,7 +47,7 @@ export function LetterGuide() {
         <div className="w-full flex flex-col gap-3 text-left text-sm bg-cloud rounded-2xl p-5 border-2 border-sky animate-pop">
           {axisMeanings.map((a) => (
             <p key={a.pair} className="text-ink/80">
-              <span className="font-bold text-cobalt">{a.pair}</span> — {a.left}{" "}
+              <span className="font-bold text-cobalt">{a.pair}</span> - {a.left}{" "}
               <span className="text-ink/50">({a.leftDesc})</span> vs {a.right}{" "}
               <span className="text-ink/50">({a.rightDesc})</span>
             </p>

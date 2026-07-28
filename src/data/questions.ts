@@ -49,8 +49,8 @@ export const questions: Question[] = [
   {
     id: "sn-1",
     axis: "SN",
-    optionA: { text: "New skill? Give you the steps, the examples, the checklist.", pole: "S" },
-    optionB: { text: "New skill? Give you the big idea first, details can wait.", pole: "N" },
+    optionA: { text: "Learning something new, you want clear steps and examples to follow.", pole: "S" },
+    optionB: { text: "Learning something new, you want the big idea first - details can wait.", pole: "N" },
   },
   {
     id: "sn-2",
@@ -61,8 +61,8 @@ export const questions: Question[] = [
   {
     id: "sn-3",
     axis: "SN",
-    optionA: { text: "Friend describes a bizarre dream - you want the play-by-play.", pole: "S" },
-    optionB: { text: "Friend describes a bizarre dream - you want to know what it means.", pole: "N" },
+    optionA: { text: "Your friend describes a bizarre dream - you want the play-by-play.", pole: "S" },
+    optionB: { text: "Your friend describes a bizarre dream - you want to know what it means.", pole: "N" },
   },
   {
     id: "sn-4",
@@ -79,8 +79,8 @@ export const questions: Question[] = [
   {
     id: "sn-6",
     axis: "SN",
-    optionA: { text: "New gadget arrives - you read the manual cover to cover.", pole: "S" },
-    optionB: { text: "New gadget arrives - you're already imagining ten uses it wasn't made for!", pole: "N" },
+    optionA: { text: "You get a new phone - you read through every setting before touching anything else.", pole: "S" },
+    optionB: { text: "You get a new phone - you're already imagining ten ways to make it yours.", pole: "N" },
   },
   {
     id: "sn-7",
@@ -99,8 +99,8 @@ export const questions: Question[] = [
   {
     id: "tf-2",
     axis: "TF",
-    optionA: { text: "Friend's upset about a mistake - you jump straight to \"here's the fix!\"", pole: "T" },
-    optionB: { text: "Friend's upset about a mistake - you sit with them first, fixing can wait.", pole: "F" },
+    optionA: { text: "Your friend's upset about a mistake - you jump straight to \"here's the fix!\"", pole: "T" },
+    optionB: { text: "Your friend's upset about a mistake - you sit with them first, fixing can wait.", pole: "F" },
   },
   {
     id: "tf-3",
@@ -149,8 +149,8 @@ export const questions: Question[] = [
   {
     id: "jp-3",
     axis: "JP",
-    optionA: { text: "Friend: \"trip leaves in 2 days, no itinerary!\"\nYou: mild internal panic.", pole: "J" },
-    optionB: { text: "Friend: \"trip leaves in 2 days, no itinerary!\"\nYou: already packing, thrilled!!", pole: "P" },
+    optionA: { text: "Your friend: \"trip leaves in 2 days, no itinerary!\"\nYou: mild internal panic.", pole: "J" },
+    optionB: { text: "Your friend: \"trip leaves in 2 days, no itinerary!\"\nYou: already packing, thrilled!!", pole: "P" },
   },
   {
     id: "jp-4",

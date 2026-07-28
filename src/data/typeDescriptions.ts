@@ -16,7 +16,7 @@ export const typeDescriptions: Record<string, TypeInfo> = {
     kaomoji: "₍^-⩊-^₎",
     catBreed: "British Shorthair",
     catWhy:
-      "British Shorthairs are steady, low-drama, and quietly devoted to their routines — much like you and your color-coded calendar.",
+      "British Shorthairs are steady, low-drama, and quietly devoted to their routines - much like you and your color-coded calendar.",
     nickname: "The Dependable Organizer",
     vibe: "has a spreadsheet for that",
     accent: "periwinkle",
@@ -29,7 +29,7 @@ export const typeDescriptions: Record<string, TypeInfo> = {
     kaomoji: "ᓚ₍^⌒ᴗ⌒^₎♡",
     catBreed: "Ragdoll",
     catWhy:
-      "Ragdolls go limp with trust the second they're held — that's you, quietly taking care of everyone until someone finally takes care of you.",
+      "Ragdolls go limp with trust the second they're held - that's you, quietly taking care of everyone until someone finally takes care of you.",
     nickname: "The Quiet Protector",
     vibe: "remembers your coffee order and your birthday",
     accent: "periwinkle",
@@ -54,39 +54,39 @@ export const typeDescriptions: Record<string, TypeInfo> = {
     kaomoji: "≽^¬ ¬^≼",
     catBreed: "Scottish Fold",
     catWhy:
-      "Scottish Folds watch you with that permanently pensive, folded-ear stare — like they're already three moves ahead and waiting for you to catch up.",
+      "Scottish Folds watch you with that permanently pensive, folded-ear stare - like they're already three moves ahead and waiting for you to catch up.",
     nickname: "The Strategic Planner",
     vibe: "has a five-year plan for the five-year plan",
     accent: "sky",
     image:
       "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Scottish_Fold_-_CFF_cat_show_Heinola_2008-05-03_IMG_7882.JPG/500px-Scottish_Fold_-_CFF_cat_show_Heinola_2008-05-03_IMG_7882.JPG",
     description:
-      "You'd rather have a plan that's actually good than a vibe that's merely fine. Not cold — you just think feelings should show their work too.",
+      "You'd rather have a plan that's actually good than a vibe that's merely fine. Not cold - you just think feelings should show their work too.",
   },
   ISTP: {
     kaomoji: "≽^•ヘ•^≼",
     catBreed: "Norwegian Forest Cat",
     catWhy:
-      "Norwegian Forest Cats are self-sufficient and built to handle themselves — unbothered by weather or drama, quietly capable of anything.",
+      "Norwegian Forest Cats are self-sufficient and built to handle themselves - unbothered by weather or drama, quietly capable of anything.",
     nickname: "The Practical Problem-Solver",
     vibe: "fixed it before you finished explaining what broke",
     accent: "blush",
     image:
       "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Dalaja-Doll-norv%C3%A9gien-ambre-blotched-tabby_avec-blanc_2008_%28cropped%29.jpg/500px-Dalaja-Doll-norv%C3%A9gien-ambre-blotched-tabby_avec-blanc_2008_%28cropped%29.jpg",
     description:
-      "Give you a problem and thirty quiet minutes and it's solved — no drama, no narration. You'd rather do the thing than talk about the thing.",
+      "Give you a problem and thirty quiet minutes and it's solved - no drama, no narration. You'd rather do the thing than talk about the thing.",
   },
   ISFP: {
     kaomoji: "₍^ㅇㅅㅇ^₎ ❀",
     catBreed: "Himalayan",
     catWhy:
-      "Himalayans are soft, plush, and effortlessly beautiful — no styling required, they just exist like that, the same way you do.",
+      "Himalayans are soft, plush, and effortlessly beautiful - no styling required, they just exist like that, the same way you do.",
     nickname: "The Gentle Artist",
     vibe: "vibes first, explains later (if ever)",
     accent: "blush",
     image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Sonny_Bunny.jpg/330px-Sonny_Bunny.jpg",
     description:
-      "You feel things at full volume but express them quietly — through a look, a playlist, a small kind gesture. Rules are more like suggestions.",
+      "You feel things at full volume but express them quietly - through a look, a playlist, a small kind gesture. Rules are more like suggestions.",
   },
   INFP: {
     kaomoji: "૮ ‿ ‿ ა ⋆⭒˚",
@@ -127,7 +127,7 @@ export const typeDescriptions: Record<string, TypeInfo> = {
   ESFJ: {
     kaomoji: "₍^♡ᴗ♡^₎",
     catBreed: "Burmese",
-    catWhy: "Burmese cats follow you room to room narrating the whole time — the ultimate warm, chatty co-host.",
+    catWhy: "Burmese cats follow you room to room narrating the whole time - the ultimate warm, chatty co-host.",
     nickname: "The Warm Host",
     vibe: "certified group-chat glue",
     accent: "periwinkle",
@@ -139,7 +139,7 @@ export const typeDescriptions: Record<string, TypeInfo> = {
   ENFJ: {
     kaomoji: "≽^✧ᴗ✧^≼",
     catBreed: "Maine Coon",
-    catWhy: "Maine Coons are huge, gentle, and somehow everyone's favorite — the unofficial mayor of the house, just like you.",
+    catWhy: "Maine Coons are huge, gentle, and somehow everyone's favorite - the unofficial mayor of the house, just like you.",
     nickname: "The Inspiring Mentor",
     vibe: "knew exactly what you needed to hear before you did",
     accent: "lilac",
@@ -158,19 +158,19 @@ export const typeDescriptions: Record<string, TypeInfo> = {
     image:
       "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Paintedcats_Red_Star_standing.jpg/330px-Paintedcats_Red_Star_standing.jpg",
     description:
-      "You've got a plan, a backup plan, and very little patience for indecision — including your own. Ambition looks good on you.",
+      "You've got a plan, a backup plan, and very little patience for indecision - including your own. Ambition looks good on you.",
   },
   ESTP: {
     kaomoji: "ᓚ₍^≧⩊≦^₎",
     catBreed: "Munchkin",
     catWhy:
-      "Munchkins are short-legged chaos agents who refuse to sit still — allergic to sitting still, just like you mid-spontaneous-plan.",
+      "Munchkins are short-legged chaos agents who refuse to sit still - allergic to sitting still, just like you mid-spontaneous-plan.",
     nickname: "The Energetic Doer",
     vibe: "said \"let's just go\" and somehow it worked out",
     accent: "blush",
     image: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Longhairedmunchkin.jpg",
     description:
-      "You're allergic to overthinking. See it, do it, laugh about it later — probably while already doing the next thing.",
+      "You're allergic to overthinking. See it, do it, laugh about it later - probably while already doing the next thing.",
   },
   ESFP: {
     kaomoji: "☆*:･₍^＊ᴗ＊^₎･:*☆",
@@ -188,14 +188,14 @@ export const typeDescriptions: Record<string, TypeInfo> = {
     kaomoji: "૮ ᗒ⩊ᗕ ა ☆",
     catBreed: "Siberian",
     catWhy:
-      "Siberians famously love water, climbing, and chasing whatever's new — a fitting metaphor for your whole personality.",
+      "Siberians famously love water, climbing, and chasing whatever's new - a fitting metaphor for your whole personality.",
     nickname: "The Enthusiastic Explorer",
     vibe: "three new obsessions since breakfast, all of them very serious",
     accent: "lilac",
     image:
       "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Samiha%27s_Siberian_cat_Moon_Pie.jpg/500px-Samiha%27s_Siberian_cat_Moon_Pie.jpg",
     description:
-      "New idea, new obsession, new best friend — all before lunch. Somehow it all makes complete sense inside your head.",
+      "New idea, new obsession, new best friend - all before lunch. Somehow it all makes complete sense inside your head.",
   },
   ENTP: {
     kaomoji: "₍^•ᗝ•^₎ ?!",

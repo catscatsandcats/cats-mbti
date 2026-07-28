@@ -1,10 +1,10 @@
 // None of this is scientific. It's just fun.
 //
 // Each type gets two "best" matches and two "worst" matches:
-//  - best #1  : the classic complementary-type pairing (flips E/I, T/F, J/P — keeps S/N)
-//  - best #2  : your "type twin" — same core wiring, opposite social battery (flips only E/I)
+//  - best #1  : the classic complementary-type pairing (flips E/I, T/F, J/P - keeps S/N)
+//  - best #2  : your "type twin" - same core wiring, opposite social battery (flips only E/I)
 //  - worst #1 : your complete opposite (flips all four letters)
-//  - worst #2 : "so similar yet so different" — identical except Thinking vs Feeling (flips only T/F)
+//  - worst #2 : "so similar yet so different" - identical except Thinking vs Feeling (flips only T/F)
 
 const best1: Record<string, string> = {
   ISTJ: "ESFP",
@@ -60,7 +60,7 @@ function worst2Of(type: string): string {
 }
 
 const best1Blurbs: Record<string, string> = {
-  "ESFP-ISTJ": "The wildcard and the planner. One brings the itinerary, the other burns it — somehow it still works.",
+  "ESFP-ISTJ": "The wildcard and the planner. One brings the itinerary, the other burns it - somehow it still works.",
   "ESTP-ISFJ": "Chaos meets comfort. They bring the plot twist, you bring the soft landing.",
   "ENTP-INFJ":
     "One sees ten futures, the other sees the one that matters. Expect 2am conversations that solve nothing and everything.",
@@ -83,10 +83,10 @@ const worst1Blurbs: Record<string, string> = {
 };
 
 const best2Blurbs: Record<string, string> = {
-  "ESTJ-ISTJ": "Same standards, same to-do list energy — one of you just recharges by talking about it out loud.",
+  "ESTJ-ISTJ": "Same standards, same to-do list energy - one of you just recharges by talking about it out loud.",
   "ESFJ-ISFJ": "Both quietly (or loudly) taking care of everyone. Between the two of you, nobody's ever hungry or forgotten.",
   "ENFJ-INFJ": "Same emotional radar, different volume. One reads the room silently, the other narrates what they see.",
-  "ENTJ-INTJ": "Same five-year plan, different meeting style — one emails it, the other calls a meeting about it.",
+  "ENTJ-INTJ": "Same five-year plan, different meeting style - one emails it, the other calls a meeting about it.",
   "ESTP-ISTP": "Same hands-on instincts, different audience size. One fixes it quietly, the other fixes it while everyone watches.",
   "ESFP-ISFP": "Same soft heart, different stage presence. One makes the art, the other performs it.",
   "ENFP-INFP": "Same daydream, louder narration. Expect a lot of \"wait, hear me out\" energy between these two.",
@@ -97,11 +97,11 @@ const worst2Blurbs: Record<string, string> = {
   "ISFJ-ISTJ": "Both quietly organized, both convinced they're right about the 'correct' way to load a dishwasher.",
   "INFJ-INTJ": "Two people with A Whole Plan who will never, ever agree on what the plan should feel like.",
   "ISFP-ISTP": "Both allergic to talking about feelings. Great at hanging out in silence, terrible at resolving anything.",
-  "INFP-INTP": "One analyzes the feeling, one just feels it — neither says it out loud. Slow-motion miscommunication.",
+  "INFP-INTP": "One analyzes the feeling, one just feels it - neither says it out loud. Slow-motion miscommunication.",
   "ESFJ-ESTJ": "Both love running the group's plans. There can only be one director of this group chat.",
   "ENFJ-ENTJ": "Both natural leaders, both certain they know what's best for everyone else. Buckle up.",
   "ESFP-ESTP": "Both the main character. Great party, terrible at letting the other one finish a story.",
-  "ENFP-ENTP": "Both chasing seventeen ideas at once — a beautiful, directionless whirlwind.",
+  "ENFP-ENTP": "Both chasing seventeen ideas at once - a beautiful, directionless whirlwind.",
 };
 
 function blurbKey(a: string, b: string) {
