@@ -15,7 +15,7 @@ export function ProgressBar({ current, total }: ProgressBarProps) {
       </div>
       <div className="relative h-3 w-full bg-cloud rounded-full overflow-visible">
         <div
-          className="h-full bg-periwinkle rounded-full transition-all duration-500 ease-out"
+          className="h-full bg-cobalt rounded-full transition-all duration-500 ease-out"
           style={{ width: `${percent}%` }}
         />
         <span
