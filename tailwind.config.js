@@ -41,7 +41,7 @@ export default {
         },
       },
       animation: {
-        wiggle: "wiggle 0.7s ease-out",
+        wiggle: "wiggle 0.8s ease-out",
         pop: "pop 0.35s ease-out",
         float: "float 3.5s ease-in-out infinite",
         drift: "drift linear forwards",
