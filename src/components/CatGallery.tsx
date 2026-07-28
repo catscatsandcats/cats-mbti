@@ -106,7 +106,7 @@ export function CatGallery({ yourType, onBack, onRetake }: CatGalleryProps) {
       <div className="flex flex-col items-center gap-3">
         <button
           onClick={onRetake}
-          className="px-9 py-4 rounded-full bg-cobalt text-cream font-bold text-xl shadow-md hover:animate-wiggle active:scale-95 transition"
+          className="px-9 py-4 rounded-full bg-cobalt text-cream font-bold text-xl shadow-md rotate-0 will-change-transform hover:animate-wiggle active:scale-95 transition"
         >
           run it back ↺
         </button>

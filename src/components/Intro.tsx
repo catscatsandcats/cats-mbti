@@ -24,7 +24,7 @@ export function Intro({ questionCount, onStart }: IntroProps) {
       </p>
       <button
         onClick={onStart}
-        className="mt-2 px-9 py-4 rounded-full bg-cobalt text-cream font-bold text-xl shadow-md hover:animate-wiggle active:scale-95 transition"
+        className="mt-2 px-9 py-4 rounded-full bg-cobalt text-cream font-bold text-xl shadow-md rotate-0 will-change-transform hover:animate-wiggle active:scale-95 transition"
       >
         let's find out ˚ʚ♡ɞ˚
       </button>

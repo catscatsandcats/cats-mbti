@@ -143,13 +143,13 @@ export function ResultScreen({ result, onRetake, onSeeBest, onSeeWorst, onSeeGal
       <div className="flex flex-col sm:flex-row gap-3 w-full">
         <button
           onClick={onSeeBest}
-          className="flex-1 px-6 py-4 rounded-full bg-cobalt text-cream font-bold text-lg shadow-md hover:animate-wiggle active:scale-95 transition"
+          className="flex-1 px-6 py-4 rounded-full bg-cobalt text-cream font-bold text-lg shadow-md rotate-0 will-change-transform hover:animate-wiggle active:scale-95 transition"
         >
           who do i vibe with? (^ᴗ^)
         </button>
         <button
           onClick={onSeeWorst}
-          className="flex-1 px-6 py-4 rounded-full bg-cloud text-cobalt font-bold text-lg border-2 border-cobalt/30 shadow-sm hover:animate-wiggle active:scale-95 transition"
+          className="flex-1 px-6 py-4 rounded-full bg-cloud text-cobalt font-bold text-lg border-2 border-cobalt/30 shadow-sm rotate-0 will-change-transform hover:animate-wiggle active:scale-95 transition"
         >
           who don't i get along with? (T⌢T)
         </button>
